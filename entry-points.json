@@ -1,0 +1,67 @@
+{
+  "$schema": "https://cloud.uipath.com/draft/2024-12/entry-point",
+  "entryPoints": [
+    {
+      "filePath": "commandes\\traiterCommande.xaml",
+      "uniqueId": "957cef2d-8da1-4bcf-ac0b-033956978a10",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "dtCommande": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": []
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "dtCommande": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          },
+          "tableCommande": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        }
+      }
+    },
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "beb8c67b-3d7c-4b88-ad1c-409c7046929b",
+      "type": "process",
+      "input": {
+        "type": "object",
+        "properties": {
+          "listerreur": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": []
+      },
+      "output": {
+        "type": "object",
+        "properties": {
+          "listerreur": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  ]
+}
